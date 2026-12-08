@@ -23,7 +23,11 @@
   <div class="container">
     <ul class="navbar-nav gap-4">
       <li class="nav-item">
-        <a class="nav-link" href="https://www.chutor-kozacki.pl" target="_blank">{{ 'nav.hotel' | translate:languageService.lang() }}</a>
+        @if (isHomePage()) {
+          <a class="nav-link" href="https://www.chutor-kozacki.pl" target="_blank">{{ 'nav.hotel' | translate:languageService.lang() }}</a>
+        } @else {
+          <a class="nav-link" routerLink="/">{{ 'nav.backHome' | translate:languageService.lang() }}</a>
+        }
       </li>
     </ul>
     <div class="d-flex d-lg-none align-items-center gap-3 ms-auto">

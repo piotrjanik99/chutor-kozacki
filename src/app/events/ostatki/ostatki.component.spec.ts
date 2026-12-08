@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { AndrzejkiComponent } from './andrzejki.component';
+import { OstatkiComponent } from './ostatki.component';
 
-describe('AndrzejkiComponent', () => {
-  let component: AndrzejkiComponent;
-  let fixture: ComponentFixture<AndrzejkiComponent>;
+describe('OstatkiComponent', () => {
+  let component: OstatkiComponent;
+  let fixture: ComponentFixture<OstatkiComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AndrzejkiComponent]
+      imports: [OstatkiComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(AndrzejkiComponent);
+    fixture = TestBed.createComponent(OstatkiComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

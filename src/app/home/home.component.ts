@@ -58,11 +58,11 @@ export class HomeComponent implements OnInit {
       description: { pl: 'Świąteczne spotkanie zespołu', en: "A festive team Christmas Eve gathering" }
     },
     {
-      image: '/Andrzejki.jpg',
-      link: '/events/andrzejki',
-      badge: { pl: 'Najbliższe', en: 'Upcoming' },
-      title: { pl: 'Andrzejki w Chutorze', en: "St. Andrew's Night at Chutor" },
-      description: { pl: 'Co ta noc wywróży?', en: 'What will this night foretell?' }
+      image: '/wesela.png',
+      link: '/events/wesela',
+      badge: { pl: 'Przyjęcia Okolicznościowe', en: 'Occasional Receptions' },
+      title: { pl: 'Wesela w Chutorze', en: "Weddings at Chutor" },
+      description: { pl: 'Wasza historia. Wyjątkowe miejsce.', en: 'Your story. Special place.' }
     },
     {
       image: '/Sylwester.jpg',

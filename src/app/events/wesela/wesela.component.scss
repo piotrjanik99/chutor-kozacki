@@ -1,0 +1,311 @@
+@use 'breakpoints' as bp;
+@use 'footer-panel' as fp;
+
+.event-hero-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-top: 1.5rem;
+  box-shadow: 0 8px 24px rgba(28, 19, 9, 0.12);
+}
+
+.event-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.wedding-info {
+  max-width: 640px;
+  margin: 2.5rem auto 0;
+  text-align: center;
+}
+
+.wedding-info-title {
+  margin: 0 0 1rem;
+  font-size: clamp(22px, 3.5vw, 28px);
+  font-weight: 700;
+  color: #2B2017;
+}
+
+.wedding-info-description {
+  margin: 0;
+  color: #6b5c4d;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.wedding-features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 720px;
+  margin: 2.5rem auto 0;
+}
+
+.wedding-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-radius: 20px;
+  background: #fff7ec;
+  border: 1px solid rgba(43, 32, 23, 0.08);
+}
+
+.wedding-feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  color: #cc7700;
+}
+
+.wedding-feature-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.wedding-feature-text {
+  margin: 0;
+  color: #2B2017;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.event-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2.5rem 0 2rem;
+}
+
+.event-back-button {
+  border-radius: 999px;
+  padding: 0.85rem 2.25rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  border: 2px solid #2B2017;
+  background: transparent;
+  color: #2B2017;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.event-back-button:hover {
+  background: #2B2017;
+  color: #fff;
+}
+
+.event-reserve-button {
+  position: relative;
+  z-index: 0;
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 2.25rem;
+  color: #fff;
+  background-color: #cc7700;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.event-reserve-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #cc7700 0%, #ffa845 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.event-reserve-button:hover {
+  transform: translateY(-1px);
+}
+
+.event-reserve-button:hover::before {
+  opacity: 1;
+}
+
+.highlights-header {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.highlight-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.highlight-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid rgba(43, 32, 23, 0.08);
+  box-shadow: 0 8px 24px rgba(28, 19, 9, 0.08);
+}
+
+.highlight-card-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.highlight-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.highlight-card-body {
+  padding: 1.5rem;
+}
+
+.highlight-card-title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(18px, 2.8vw, 21px);
+  font-weight: 700;
+  color: #2B2017;
+}
+
+.highlight-card-description {
+  margin: 0;
+  color: #6b5c4d;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.closing-paragraph {
+  margin: 0 0 1rem;
+  text-align: center;
+  color: #6b5c4d;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.closing-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.closing-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 20px;
+  margin: 2.5rem 0 2rem;
+  box-shadow: 0 8px 24px rgba(28, 19, 9, 0.12);
+}
+
+.closing-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.trait-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+}
+
+.trait-badge {
+  padding: 0.5rem 1.25rem;
+  border-radius: 999px;
+  background: #fff7ec;
+  border: 1px solid rgba(204, 119, 0, 0.25);
+  color: #cc7700;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+}
+
+.menu-subheading {
+  margin: 2rem auto 1rem;
+  max-width: 1200px;
+  font-size: clamp(19px, 3vw, 22px);
+  font-weight: 700;
+  color: #2B2017;
+  text-align: center;
+}
+
+.final-cta {
+  font-weight: 700;
+  font-size: 18px;
+  color: #cc7700;
+}
+
+.taste-photos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 2.5rem 0 2rem;
+}
+
+.taste-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(28, 19, 9, 0.12);
+}
+
+.taste-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.footer {
+  @include fp.footer-panel;
+}
+
+.footer-copyright {
+  @include fp.footer-copyright;
+}
+
+@include bp.md {
+  .wedding-features {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .highlight-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .highlight-card-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .taste-photos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .event-actions {
+    flex-direction: row;
+  }
+
+  .event-back-button,
+  .event-reserve-button {
+    min-width: 220px;
+  }
+}

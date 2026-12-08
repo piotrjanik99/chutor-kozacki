@@ -4,9 +4,10 @@ import {HomeComponent} from "./home/home.component";
 import {OrderComponent} from "./order/order.component";
 import {PromoComponent} from "./promo/promo.component";
 import {EventsComponent} from "./events/events.component";
-import {AndrzejkiComponent} from "./events/andrzejki/andrzejki.component";
+import {OstatkiComponent} from "./events/ostatki/ostatki.component";
 import {SylwesterComponent} from "./events/sylwester/sylwester.component";
 import {WigiliaComponent} from "./events/wigilia/wigilia.component";
+import {WeselaComponent} from "./events/wesela/wesela.component";
 
 export const routes: Routes = [
   {
@@ -30,12 +31,16 @@ export const routes: Routes = [
     loadComponent:() => WigiliaComponent,
   },
   {
-    path: 'events/andrzejki',
-    loadComponent:() => AndrzejkiComponent,
+    path: 'events/ostatki',
+    loadComponent:() => OstatkiComponent,
   },
   {
     path: 'events/sylwester',
     loadComponent:() => SylwesterComponent,
+  },
+  {
+    path: 'events/wesela',
+    loadComponent:() => WeselaComponent,
   },
   {
     path: 'promo',

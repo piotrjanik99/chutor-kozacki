@@ -3,6 +3,7 @@ import { BilingualText } from '../models/bilingual.model';
 export const UI_TRANSLATIONS: Record<string, BilingualText> = {
   // Navigation (shared across header desktop nav, header mobile nav, footer)
   'nav.hotel': { pl: '< Chutor Kozacki', en: '< Chutor Kozacki' },
+  'nav.backHome': { pl: 'Strona główna', en: 'Home Page' },
   'nav.specialties': { pl: 'Nasze specjały', en: 'Specialties' },
   'nav.events': { pl: 'Wydarzenia', en: 'Events' },
   'nav.gallery': { pl: 'Galeria', en: 'Gallery' },
@@ -152,5 +153,6 @@ export const UI_TRANSLATIONS: Record<string, BilingualText> = {
   'eventDetail.backToEvents': { pl: 'Wróć do wydarzeń', en: 'Back to Events' },
   'eventDetail.reserveTable': { pl: 'Zarezerwuj stolik', en: 'Reserve a Table' },
   'eventDetail.offerVariants': { pl: 'Warianty oferty', en: 'Offer Variants' },
-  'eventDetail.offerDetailsHeading': { pl: 'Szczegóły oferty', en: 'Offer Details' }
+  'eventDetail.offerDetailsHeading': { pl: 'Szczegóły oferty', en: 'Offer Details' },
+  'eventDetail.notifyMe': { pl: 'Napisz do nas', en: 'Message Us' }
 };

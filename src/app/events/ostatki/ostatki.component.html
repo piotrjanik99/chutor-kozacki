@@ -1,0 +1,37 @@
+<div #ostatkiTop>
+  <app-section-header [title]="title()" [subtitle]="subtitle()" level="h1"></app-section-header>
+</div>
+
+<div class="container">
+  <div class="coming-soon-card">
+    <div class="confetti" aria-hidden="true">
+      @for (i of [1,2,3,4,5,6,7,8,9,10,11,12]; track i) {
+        <span class="confetti-piece"></span>
+      }
+    </div>
+
+    <span class="coming-soon-badge">{{ badge() }}</span>
+
+    <p class="coming-soon-teaser">{{ teaser() }}</p>
+
+    <div class="coming-soon-divider" aria-hidden="true">
+      <span></span>
+      <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0l2.6 7.2L22 10l-7.4 2.8L12 20l-2.6-7.2L2 10l7.4-2.8L12 0z"/></svg>
+      <span></span>
+    </div>
+
+    <p class="coming-soon-notify">{{ notify() }}</p>
+
+    <div class="event-actions">
+      <button type="button" class="event-back-button" routerLink="/events">{{ 'eventDetail.backToEvents' | translate:languageService.lang() }}</button>
+      <button type="button" class="event-reserve-button" (click)="contactModal.open()">{{ 'eventDetail.notifyMe' | translate:languageService.lang() }}</button>
+    </div>
+  </div>
+</div>
+
+<app-contact-modal #contactModal></app-contact-modal>
+
+<div class="row gx-0 footer mt-5">
+  <app-footer></app-footer>
+  <span class="footer-copyright">Chutor Kozacki </span>
+</div>

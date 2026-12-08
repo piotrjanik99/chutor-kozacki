@@ -30,10 +30,10 @@ export class EventsComponent implements AfterViewInit {
   private upcomingEventsData = [
     {
       image: '/events/Andrzejki.jpg',
-      link: '/events/andrzejki',
-      title: { pl: 'Andrzejki w Chutorze', en: "St. Andrew's Night at Chutor" },
-      meta: { pl: '21 listopada | godz. 19:00', en: 'November 21 | 7:00 PM' },
-      description: { pl: 'Kolacja i zabawa do białego rana', en: 'Dinner and dancing till dawn' }
+      link: '/events/ostatki',
+      title: { pl: 'Ostatki w Chutorze', en: 'Shrovetide at Chutor' },
+      meta: { pl: '', en: '' },
+      description: { pl: 'Wkrótce szczegóły', en: 'Details soon' }
     },
     {
       image: '/events/Sylwester.jpg',
@@ -105,8 +105,8 @@ export class EventsComponent implements AfterViewInit {
           ? 'Najbliższe wydarzenia - Chutor Kozacki Restauracja'
           : 'Upcoming Events - Chutor Kozacki Restaurant',
         description: lang === 'pl'
-          ? 'Sprawdź nadchodzące wydarzenia w restauracji Chutor Kozacki w Bieszczadach: Andrzejki oraz Sylwester 2026/2027.'
-          : "Check out upcoming events at Chutor Kozacki restaurant in the Bieszczady Mountains: St. Andrew's Night and New Year's Eve 2026/2027."
+          ? 'Sprawdź nadchodzące wydarzenia w restauracji Chutor Kozacki w Bieszczadach: Ostatki oraz Sylwester 2026/2027.'
+          : "Check out upcoming events at Chutor Kozacki restaurant in the Bieszczady Mountains: Shrovetide and New Year's Eve 2026/2027."
       });
     });
   }

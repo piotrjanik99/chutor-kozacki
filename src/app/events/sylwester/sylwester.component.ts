@@ -37,7 +37,7 @@ export class SylwesterComponent implements AfterViewInit {
       {
         price: { pl: '435 zł/osoba', en: '435 PLN/person' },
         title: { pl: 'Bal sylwestrowy', en: "New Year's Eve Ball" },
-        note: { pl: 'cena promocyjna do 20.11', en: 'promotional price until Nov 20' }
+        note: null
       },
       {
         price: { pl: '660 zł/osoba', en: '660 PLN/person' },
@@ -62,7 +62,8 @@ export class SylwesterComponent implements AfterViewInit {
       { pl: 'Bufet dań ciepłych.', en: 'A hot dish buffet.' },
       { pl: 'Bufet zimnych przystawek.', en: 'A cold appetizer buffet.' },
       { pl: 'Bufet słodkości.', en: 'A dessert buffet.' },
-      { pl: 'Dwa drinki dla każdej osoby.', en: 'Two drinks per person.' },
+      { pl: 'Drinki gratis.', en: 'Cocktails free of charge.' },
+      { pl: '0,5 litra wódki na parę.', en: '0,5 liter of vodka per pair' },
       { pl: 'Lampka szampana o północy.', en: 'A glass of champagne at midnight.' }
     ],
     attractionsGroupTitle: { pl: 'Atrakcje', en: 'Entertainment' },
